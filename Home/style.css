@@ -1,0 +1,698 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Single:wght@100..900&family=Playwrite+AT:ital,wght@0,100..400;1,100..400&family=Playwrite+GB+J+Guides:ital@0;1&family=Playwrite+NZ+Basic:wght@100..400&family=SN+Pro:ital,wght@0,200..900;1,200..900&display=swap');
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  background-color: #6D9E51;
+  color: #FEFFD3;
+  font-family: Arial, sans-serif;
+}
+* {
+    box-sizing: border-box;
+}
+
+header{
+  width: 100%;
+  background-color: transparent;
+}
+header h1{
+  margin-left: 45%;
+  font-size: 25px;
+  font-family: "Playwrite NZ Basic", cursive;
+  font-weight: 400;
+  color: brown;
+}
+header h1 span{
+  color: #FEFFD3;
+}
+header button{
+  display: inline-block;
+    position: absolute;
+    left: 90%;
+    top: 95%;
+    transform: translate3d(-50%, -50%, 0);
+    padding: 0.5rem 1rem;
+    border-radius: 50px;
+    background: transparent;
+    box-shadow: 0 10px 20px #000;
+    cursor: pointer;
+    border-color: transparent;
+}
+header button:hover{
+        transform: translate3d(-50%, -55%, 0);
+}
+header button a{
+  font-size: 13px;
+  font-weight: 200;
+  font-family: "Playwrite AT", cursive;
+  text-decoration: none;
+  color: #fff;
+}
+.one{
+  margin-top: -6%;
+  font-family: "Playwrite AT", cursive;
+}
+.one h1{
+  margin-left: 35%;
+  font-size: 30px;
+  font-weight: 200;
+}
+.one h2{
+  margin-left: 32%;
+  font-size: 18px;
+}
+.one h2 span{
+  color: brown;
+  font-weight: 300;
+}
+.one img{
+  width: 35%;
+  margin-left: 30%;
+}
+.one .img img{
+  width: 20%;
+  margin-left: 37%;
+  border-bottom: 2px solid #FEFFD3;
+  transition: 0.3s ease;
+}
+.one .img img:hover{
+    transform: scale(1.1);
+}
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #286430;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #ccc;
+}
+.second {
+    margin-top: 10rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Playwrite AT", cursive;
+}
+
+.second .wrapper{
+    position: relative;
+    width: 66rem;
+    height: 45rem;
+    padding: 2rem;
+    perspective: 250rem;
+    overflow: hidden;
+    animation: show-animate 2s forwards;
+}
+
+@keyframes show-animate {
+    0%, 30% {
+        opacity: 0;
+        transform: rotate(-20deg);
+    }
+    100% {
+        opacity: 1;
+        transform: rotate(0deg);
+    }
+}
+
+.second .cover {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 50%;
+    border-radius: 20px;
+    height: 100%;
+    background: linear-gradient(90deg, #ddd, #6D9E51);
+    box-shadow: 0 0 0.8rem rgba(0,0,0,0.3);
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    transform-origin: right;
+}
+
+.second .cover.cover-left{
+    z-index: -1;
+}
+
+.second .cover.cover-right{
+    z-index: 100;
+    transition: transform 1s cubic-bezier(.645, .045, .355, 1);
+}
+
+.second .cover.cover-right.turn {
+    transform: rotateY(180deg);
+}
+
+.second .book {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    perspective: 250rem;
+}
+
+.second .book .book-page {
+    position: absolute;
+    top: 0;
+    width: 50%;
+    border-radius: 30px;
+    height: 100%;
+    background: linear-gradient(90deg, #ddd, #6D9E51);
+    box-shadow: 0 0 .6rem rgba(0,0,0,0.2);
+    padding: 2rem;
+    box-sizing: border-box; 
+}
+
+
+.second .book-page.page-left{
+    box-shadow: -.6rem .6rem .6rem rgba(0,0,0,0.2);
+}
+
+.second .profile-page{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.second .profile-page img{
+     max-width: 180px;
+     border-radius: 20%;
+     border: 4px solid #333;
+     margin-bottom: .8rem;
+}
+
+.second .profile-page h1 {
+    font-size: 25px;
+  font-family: "Playwrite NZ Basic", cursive;
+  font-weight: 400;
+  color: brown;
+}
+
+.second .profile-page h3{
+    color: #FEFFD3;
+    font-size: 10px;
+  font-weight: 200;
+  font-family: "Playwrite AT", cursive;
+    margin-bottom: .6rem;
+}
+
+.second .profile-page p {
+    font-size: 1rem;
+    margin: 1rem 0;
+  font-family: "Playwrite AT", cursive;
+    text-align: center;
+}
+.second .profile-page p span{
+  color: brown;
+}
+.second .social-media a{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    text-decoration: none;
+    border: 2px solid #286430;
+    border-radius: 50%;
+    font-size: 1.2rem;
+    color: #bdbdbd;
+    background: #286430;
+    margin: 0 .3rem;
+    transition: .4s;
+}
+
+.second .social-media a:hover{
+    background: transparent;
+    color: #fff;
+}
+
+.second .btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 9rem;
+    height: 2.8rem;
+    background: #6D9E51;
+    border: 2px solid #286430;
+    border-radius: 8px;
+    font-size: 1rem;
+    color: #333;
+    margin: .5rem;
+    transition: 0.3s ease;
+    text-decoration: none;
+}
+.second .btn:hover{
+  transform: scale(1.1);
+}
+.second .book-page.page-right{
+    right: 0;
+    transform-style: preserve-3d;
+    transform-origin: left;
+    z-index: 1; 
+    transition: transform 1s cubic-bezier(.645, .045, .355, 1), z-index 0.5s;
+}
+
+.second .book-page.page-right.turn{
+    transform: rotateY(-180deg);
+}
+
+.second .book-page .page-front,
+.second .book-page .page-back{
+    position: absolute;
+    width: 90%;
+    height: 90%;
+    background: linear-gradient(90deg, #ddd, #6D9E51);
+    padding: 1.5rem 2rem;
+    backface-visibility: hidden;
+}
+
+.second .book-page .page-front{
+    transform: rotateY(0deg);
+}
+
+.second .book-page .page-back{
+    transform: rotateY(180deg);
+}
+
+.second .title {
+    text-align: center;
+    font-size: 25px;
+  font-family: "Playwrite NZ Basic", cursive;
+  font-weight: 400;
+  color: brown;
+    margin-bottom: 1rem;
+}
+
+.second .workeduc-box {
+    border-left: 1px solid #fff;
+    margin-top: 1rem;
+    padding-left: 1rem;
+}
+
+.second .workeduc-content {
+    margin-bottom: 1.5rem;
+}
+
+.second .workeduc-content .year {
+    color: #6D9E51;
+    font-size: 12px;
+  font-family: "Playwrite NZ Basic", cursive;
+  font-weight: 400;
+}
+
+.second .workeduc-content h3{
+    margin: .5rem 0;
+    font-size: 10px;
+    color: #8d3c3c;
+  font-weight: 200;
+  font-family: "Playwrite AT", cursive;
+}
+.second .workeduc-content p{
+  font-weight: 200;
+  font-family: "Playwrite AT", cursive;
+  font-size: 7px;
+}
+
+.second .skills-box{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.second .skills-content{
+    flex: 1 1 15rem;
+}
+
+.second .skills-content .content{
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+}
+
+.second .skills-content span{
+    border: 2px solid #868686;
+    color: #286430;
+    padding: .5rem;
+    border-radius: 50px;
+    font-size: .9rem;
+}
+.second .skills-content h3{
+    color: #8d3c3c;
+    font-family: "Playwrite NZ Basic", cursive;
+}
+
+
+.second .number-page{ position: absolute; bottom: 1rem; left: 50%; transform: translateX(-50%); font-weight: bold; color: brown; }
+
+.second .nextprev-btn {
+    position: absolute;
+    bottom: 1rem;
+    right: 1.5rem;
+    font-size: 2rem;
+    cursor: pointer;
+    color: #8d3c3c;
+    z-index: 100; 
+}
+
+
+.second .nextprev-btn.back{
+    left: 2rem;
+}
+
+.second .back-profile{
+    position: absolute;
+    bottom: 1rem;
+    right: 2rem;
+    border: 1px solid #ccc;
+    padding: .3rem .5rem;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+}
+.second .back-profile a{
+    text-decoration: none;
+    color: #8d3c3c;
+}
+.second .back-profile h2{
+    color: #8d3c3c;
+    font-family: "Playwrite AT", cursive;
+    font-size: 10px;
+    text-decoration: none;
+}
+.second .img img{
+     max-width: 200px;
+     border-radius: 20%;
+     margin-left: 15%;
+     border: 4px solid #333;
+     margin-bottom: .8rem;
+}
+.second .img h3{
+    font-size: 20px;
+    color: #6D9E51;
+    font-family: "Playwrite AT", cursive;
+    margin-left: 25%;
+}
+.third{
+    margin-top: 10%;
+}
+.third .slider-container {
+  position: relative;
+  overflow: hidden;
+  width: 100vw;
+  height: 100vh;
+}
+
+.third .left-slide {
+  height: 100%;
+  width: 65%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  transition: transform 0.5s ease-in-out;
+}
+
+.third .left-slide > div {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+.third .left-slide h1 {
+  font-size: 30px;
+  margin-bottom: 10px;
+  margin-top: -30px;
+  font-family: "Playwrite NZ Basic", cursive;
+}
+
+.third .left-slide p {
+    font-size: 20px;
+    font-weight: 300;
+    font-family: "Playwrite AT", cursive;
+}
+.third .left-slide h2 {
+  font-size: 15px;
+  margin-bottom: 10px;
+  margin-top: 10px;
+  font-family: "Playwrite NZ Basic", cursive;
+}
+.third .left-slide .songs {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: row; 
+    gap: 15px;
+}
+
+.third .left-slide .songs p {
+    padding: 10px 30px;
+    cursor: pointer;
+    font-size: 15px;
+    border: none;
+}
+.third .left-slide button{
+    display: inline-block;
+    position: absolute;
+    margin-top: 70%;
+    margin-left: 95%;
+    transform: translate3d(-50%, -50%, 0);
+    padding: 0.5rem 1rem;
+    border-radius: 50px;
+    background: transparent;
+    box-shadow: 0 10px 20px #000;
+    cursor: pointer;
+    border-color: transparent;
+}
+.third .left-slide button:hover{
+        transform: translate3d(-50%, -55%, 0);
+}
+.third .left-slide button a{
+  font-size: 13px;
+  font-weight: 200;
+  font-family: "Playwrite AT", cursive;
+  text-decoration: none;
+  color: #fff;
+}
+.third .right-slide {
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 65%;
+  width: 50%;
+  transition: transform 0.5s ease-in-out;
+}
+
+.third .right-slide > div {
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+  height: 100%;
+  width: 100%;
+}
+
+.third button {
+  background-color: #fff;
+  border: none;
+  color: #aaa;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 15px;
+  margin-left: 30%;
+}
+
+.third button:hover {
+  color: #222;
+}
+
+.third button:focus {
+  outline: none;
+}
+
+.third .slider-container .action-buttons button {
+  position: absolute;
+  left: 35%;
+  top: 50%;
+  z-index: 100;
+}
+
+.third .slider-container .action-buttons .down-button {
+  transform: translateX(-100%);
+  border-top-left-radius: 5px;
+  border-bottom-left-radius: 5px;
+}
+
+.third .slider-container .action-buttons .up-button {
+  transform: translateY(-100%);
+  border-top-right-radius: 5px;
+  border-bottom-right-radius: 5px;
+}
+@import url('https://fonts.googleapis.com/css?family=Roboto:400,700');
+
+.fourth{
+  margin-top:10%;
+  height: 70vh;
+  border:2px solid #fff;  
+  border-radius:50px;
+  
+}
+.fourth .options{
+  display:flex;
+  width:90%;
+  max-width:900px;
+  height:400px;
+  margin-left: 20%;
+  margin-top: 5%;
+}
+
+.fourth .option{
+  position:relative;
+  flex:0.4;
+  margin:1px;
+  border-radius:30px;
+  background-size:cover;
+  background-position:center;
+  cursor:pointer;
+  transition:.5s ease;
+  overflow:hidden;
+}
+.option:nth-child(1){--default:#ED5565;}
+.option:nth-child(2){--default:#FC6E51;}
+.option:nth-child(3){--default:#FFCE54;}
+.option:nth-child(4){--default:#2ECC71;}
+.option:nth-child(5){--default:#5D9CEC;}
+
+.fourth .option{
+  background:var(--optionBackground,var(--default));
+}
+
+.fourth .option.active{
+  flex:5;
+  border-radius:40px;
+}
+
+.fourth .option .shadow{
+  position:absolute;
+  bottom:0;
+  left:0;
+  right:0;
+  height:120px;
+  background:linear-gradient(to top,rgba(0,0,0,.7),transparent);
+}
+
+.fourth .label{
+  position:absolute;
+  bottom:20px;
+  left:20px;
+  display:flex;
+  align-items:center;
+  color:#fff;
+}
+
+.fourth .icon{
+  width:80%;
+  margin-left: -15%;
+  background:transparent;
+  color:#286430;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-size:3rem;  
+}
+
+
+.fourth .info{
+  margin-left:10px;
+  opacity:0;
+  transform:translateX(20px);
+  transition:.3s ease;
+  white-space:nowrap;
+}
+
+.fourth .option.active .info{
+  opacity:1;
+  transform:translateX(0);
+}
+
+.fourth .option:not(.active) .info{
+  opacity:0;
+  transform:translateX(20px);
+}
+
+
+.fourth .main{
+  font-weight:bold;
+  font-size:1.2rem;
+  font-family: "Playwrite AT", cursive;
+  color: #8d3c3c;
+}
+
+.fourth .sub{
+  font-size:.9rem;
+  opacity:.8;
+  font-family: "Playwrite NZ Basic", cursive;
+}
+.mini-footer {
+  background-color: #4a6fb6;
+  width: 90%;
+  height: 50px;
+  border-radius: 50px;
+  margin: -2% auto 30px;  
+  display: flex;
+  align-items: center;
+  position: relative;
+  z-index: 5;
+  margin-top: 10%;
+}
+
+
+
+.footer-wrap {
+  width: 100%;
+  padding: 0 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  font-family: "Playwrite AT", cursive;
+  gap: 10px;
+  color: #fff;
+  font-size: 13px;
+  margin-left: 10%;
+  margin-top: -1%;
+}
+
+.footer-logo img {
+  width: 36px;
+  height: auto;
+}
+.footer-logo p span{
+color: #333;}
+.footer-social {
+  display: flex;
+  gap: 15px;
+}
+
+.footer-social a {
+  color: #fff;
+  font-size: 20px;
+text-decoration: none;
+  transition: color 0.3s, transform 0.3s;
+}
+
+.footer-social a:hover {
+  color: #000;
+  transform: translateY(-2px);
+}
+.footer-social .music{
+  margin-left: -280%;
+}

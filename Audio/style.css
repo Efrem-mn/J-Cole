@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Single:wght@100..900&family=Playwrite+AT:ital,wght@0,100..400;1,100..400&family=Playwrite+GB+J+Guides:ital@0;1&family=Playwrite+NZ+Basic:wght@100..400&family=SN+Pro:ital,wght@0,200..900;1,200..900&display=swap');
+
+  ::selected{
+    color: #333;
+  }
+  header{
+  width: 100%;
+  background-color: transparent;
+}
+header h1{
+  margin-left: 45%;
+  font-size: 25px;
+  font-family: "Playwrite NZ Basic", cursive;
+  font-weight: 400;
+  color: brown;
+}
+header h1 span{
+  color: #FEFFD3;
+}
+header button{
+  display: inline-block;
+    position: absolute;
+    left: 90%;
+    top: 5%;
+    transform: translate3d(-50%, -50%, 0);
+    padding: 0.5rem 1rem;
+    border-radius: 50px;
+    background: transparent;
+    color: #333;
+    box-shadow: 0 10px 20px #000;
+    cursor: pointer;
+    border-color: transparent;
+}
+header button:hover{
+        transform: translate3d(-50%, -55%, 0);
+}
+header button a{
+  font-size: 13px;
+  font-weight: 200;
+  font-family: "Playwrite AT", cursive;
+  text-decoration: none;
+  color: #FEFFD3;
+}
+  html, body{
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    height: 100vh;
+    width: 100vw;
+    background: #6D9E51;
+    color: #ccc;
+    font-family: "Playwrite AT", cursive;
+    position: relative;
+  }
+  
+  *{
+    box-sizing: border-box;
+    transition: all 0.12s cubic-bezier(0.42, 0.54, 0.22, 1.26);
+  }
+  
+  #canvas {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+  }
+  
+  audio {
+    position: fixed;
+    left: 10px;
+    bottom: -10px;
+    width: calc(100% - 20px);
+  }
+  
+  audio.active{
+    bottom: 10px;
+  }
+  
+  #thefile{
+    width: 0.1px;
+      height: 0.1px;
+      opacity: 0;
+      overflow: hidden;
+      position: absolute;
+      z-index: 1;
+  }
+  
+  label.file{
+    display: inline-block;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate3d(-50%, -50%, 0);
+    padding: 1rem 2rem;
+    border-radius: 4px;
+    
+    background: transparent;
+    color: #333;
+    font-size: 1.25em;
+    font-weight: 700;
+    box-shadow: 0 20px 60px #333;
+  
+    cursor: pointer;
+  }
+  
+  
+  label.file:hover{
+      background: #fff;
+      transform: translate3d(-50%, -55%, 0);
+  }
+  
+  label.file:active{
+      background: #FEFFD3;
+      transform: translate3d(-50%, -45%, 0);
+  }
+  
+  label.file.normal{
+    transform: translate3d(10%, 50%, 0);
+    padding: 0.2rem 2rem;
+    font-size: 1rem;
+    top: 0;
+    left: 0;
+  }

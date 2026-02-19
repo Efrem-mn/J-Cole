@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Jcole</title>
+  <link rel="icon" href="img/img (3).png" sizes="75x75" type="image/x-icon" />
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div id="scrollDist"></div>
+
+  <div id="app">
+    <svg id="headlines" viewBox="0 0 586 150">
+      <g id="txt1">
+        <text x="50%" y="80" text-anchor="middle" font-size="100" class="headline-text">JCOLE</text>
+      </g>
+      <g id="txt2" opacity="0">
+  <rect x="143" y="95" width="300" height="60" rx="10" ry="10" stroke="#fff" stroke-width="2" fill="none" />
+  <text x="50%" y="133" text-anchor="middle" font-size="30" class="headline-text" style="stroke-width:1; fill:#fff;">SEE MORE</text>
+</g>
+    </svg>
+
+    <a id="btnSeeMore" href="Home/index.html" target="_blank"></a>
+
+    <div id="imgGroup">
+      
+      <img src="img/img (1).jpg" data-x="200" data-y="250" alt="Vintage">
+      <img src="img/img (2).jpg" data-x="-100" data-y="-150" alt="Nature">
+      <img src="img/img (3).jpg" data-x="-500" data-y="50" alt="Tech">
+      <img src="img/img (4).jpg" data-x="-60" data-y="-10" alt="Desk">
+      <img src="img/img (5).jpg" data-x="-200" data-y="-200" alt="Hillside">
+      <img src="img/img (6).jpg" data-x="100" data-y="-150" alt="Brick">
+      <img src="img/img (7).jpg" data-x="-300" data-y="50" alt="Beach">
+      <img src="img/img (2).png" data-x="300" data-y="0" alt="Tracks">
+    </div>
+
+    <div id="detail">
+      <div id="detailImg"></div>
+      <div id="detailTxt"></div>
+    </div>
+
+    <svg width="100%" height="100%" fill="none" stroke="#fff" id="cursorContainer">
+      <g id="cursor">
+        <circle id="cursorCircle" cx="0" cy="0" r="12" stroke-width="3"/>
+        <path id="cursorClose" d="M-25,-25 L25,25 M-25,25 L25,-25" opacity="0" stroke-width="3.5"/>
+      </g>
+    </svg>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.10.4/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.10.4/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.10.4/ScrollToPlugin.min.js"></script>
+  <script src="./script.js"></script>
+</body>
+</html>
